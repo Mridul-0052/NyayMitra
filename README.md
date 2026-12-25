@@ -145,4 +145,4 @@ The frontend needs one variable in production: `VITE_API_URL`, the address of th
 
 ## Author
 
-Built by Prabhleen Kaur ([@Prabhkaur18](https://github.com/Prabhkaur18)).
+Built by Mridul Anand Mishra([@Mridul-0052](https://github.com/Mridul-0052)).
